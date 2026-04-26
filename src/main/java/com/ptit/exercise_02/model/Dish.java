@@ -1,0 +1,22 @@
+package com.ptit.exercise_02.model;
+
+public class Dish {
+    private String name;
+    private String category;
+
+    public Dish() {
+    }
+
+    public Dish(String name, String category) {
+        this.name = name;
+        this.category = category;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+}
